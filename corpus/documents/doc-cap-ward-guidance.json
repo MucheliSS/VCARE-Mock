@@ -1,0 +1,26 @@
+{
+  "id": "doc-cap-ward-guidance",
+  "approved_by": "Clinical VCARE-SG team",
+  "approved_on": "2026-04-20",
+  "summary": "Ward CAP decisions should remain proportionate to severity, resistant-organism risk, and early review findings rather than default breadth.",
+  "chunks": [
+    {
+      "heading": "Initial empiric proportionality",
+      "content": "For ward-managed CAP, begin with the narrowest empiric regimen justified by severity and resistant-organism risk rather than reflexive broad-spectrum coverage.",
+      "source_tags": ["cap", "severity", "initial_therapy", "stewardship"],
+      "node_tags": ["initial_therapy", "value"]
+    },
+    {
+      "heading": "Escalation checks",
+      "content": "Before broadening therapy, review prior microbiology, recent healthcare exposure, recent antibiotics, aspiration risk, and the actual severity signals in front of you.",
+      "source_tags": ["cap", "severity", "stewardship", "value"],
+      "node_tags": ["initial_therapy", "48h_review", "value"]
+    },
+    {
+      "heading": "Forty-eight hour review",
+      "content": "Reassess within 48 to 72 hours using cultures, oxygen requirement, fever trajectory, and haemodynamic stability. De-escalation is part of good initial prescribing, not an optional extra.",
+      "source_tags": ["review", "cultures", "de-escalation", "stewardship"],
+      "node_tags": ["48h_review", "de_escalation", "value"]
+    }
+  ]
+}

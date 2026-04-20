@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS app_snapshot (
+  snapshot_id TEXT PRIMARY KEY,
+  state_json JSONB NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

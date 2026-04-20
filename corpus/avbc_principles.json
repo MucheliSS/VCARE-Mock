@@ -1,0 +1,54 @@
+{
+  "principles": [
+    {
+      "id": "avbc-evidence",
+      "title": "Evidence-based care",
+      "principle": "Provide treatments that are proven to be necessary and beneficial for long-term health.",
+      "why_it_matters": "AVBC begins by asking whether the intervention is clinically justified, not merely available or familiar.",
+      "source_title": "About Appropriate & Value-Based Care (AVBC)",
+      "source_url": "https://hpp.moh.gov.sg/avbc/about/",
+      "source_updated": "2025-07-29",
+      "tags": ["initial_therapy", "review", "duration", "value", "stewardship"]
+    },
+    {
+      "id": "avbc-patient-centred",
+      "title": "Patient-centred care",
+      "principle": "Encourage open conversations so that care aligns with each patient's needs and values.",
+      "why_it_matters": "The platform should not treat value as system cost alone; it must surface burden, trade-offs, and what matters to the patient.",
+      "source_title": "About Appropriate & Value-Based Care (AVBC)",
+      "source_url": "https://hpp.moh.gov.sg/avbc/about/",
+      "source_updated": "2025-07-29",
+      "tags": ["patient_burden", "follow_up", "discharge", "value"]
+    },
+    {
+      "id": "avbc-sustainability",
+      "title": "Sustainability and stewardship",
+      "principle": "Reduce waste, avoid unnecessary care, and direct resources toward interventions that deliver better outcomes.",
+      "why_it_matters": "Escalation, prolonged duration, and extra bed-days need to be challenged when they do not improve outcomes.",
+      "source_title": "Frequently Asked Questions",
+      "source_url": "https://hpp.moh.gov.sg/avbc/faq/",
+      "source_updated": "2025-06-18",
+      "tags": ["de_escalation", "duration", "discharge", "stewardship", "value"]
+    },
+    {
+      "id": "avbc-appropriateness",
+      "title": "Appropriateness made explicit",
+      "principle": "AVBC makes appropriateness explicit and central: care should be clinically appropriate, cost-effective, and focused on outcomes that matter to patients.",
+      "why_it_matters": "The case logic should ask for the narrowest safe choice and make the justification visible.",
+      "source_title": "Frequently Asked Questions",
+      "source_url": "https://hpp.moh.gov.sg/avbc/faq/",
+      "source_updated": "2025-06-18",
+      "tags": ["initial_therapy", "de_escalation", "value", "stewardship"]
+    },
+    {
+      "id": "avbc-right-care",
+      "title": "Right care, right time, right cost",
+      "principle": "Emphasising appropriateness reinforces the principle of providing the right care, at the right time, and at the right cost.",
+      "why_it_matters": "This is the clearest rule for route switch, duration discipline, discharge timing, and avoiding inertia.",
+      "source_title": "Frequently Asked Questions",
+      "source_url": "https://hpp.moh.gov.sg/avbc/faq/",
+      "source_updated": "2025-06-18",
+      "tags": ["iv_to_oral", "duration", "discharge", "patient_burden", "value"]
+    }
+  ]
+}

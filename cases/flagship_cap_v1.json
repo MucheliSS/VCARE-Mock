@@ -1,0 +1,202 @@
+{
+  "id": "case-cap-flagship",
+  "slug": "flagship-cap-v1",
+  "title": "Flagship CAP Case: Value-conscious ward management",
+  "discipline": "Infectious Diseases",
+  "corpus_version": "sg-cap-curated-v1",
+  "case_version": "1.0.0",
+  "condition_pair": "flagship",
+  "briefing": "A ward-level community-acquired pneumonia admission is improving but repeatedly tempts the clinician toward broader, longer, and more convenient care than the case seems to justify.",
+  "internal_only": false,
+  "authoring_notes": [
+    "Flagship exemplar for the pilot prototype.",
+    "Designed to surface AVBC tensions around proportionality, stewardship, burden, and discharge timing."
+  ],
+  "nodes": [
+    {
+      "id": "node-initial-antibiotic",
+      "title": "Initial empiric plan",
+      "context": "The patient has ward-level CAP, needs low-flow oxygen, has no ICU criteria, and no strong resistant-organism history.",
+      "decision_prompt": "What empiric antibiotic strategy would you start with, and why is that plan proportionate rather than reflexively broad?",
+      "reflection_prompt": "Which part of your initial plan came from stewardship rather than habit?",
+      "node_tags": ["initial_therapy", "stewardship", "value"],
+      "allowed_source_tags": ["cap", "severity", "stewardship", "value", "initial_therapy"],
+      "reference_ids": ["avbc-evidence", "avbc-appropriateness"],
+      "socratic_prompts": [
+        "Which findings here actually justify escalation, and which only make broad coverage feel psychologically safer?",
+        "If you had to defend a narrower regimen, which severity and resistant-organism signals would carry the argument?"
+      ],
+      "checkpoints": [
+        {
+          "id": "cap-severity-check",
+          "label": "Links regimen breadth to actual severity",
+          "rubric_dimension_id": "clinical_proportionality",
+          "importance": "core",
+          "keywords": ["ward", "icu", "shock", "stable", "severity"],
+          "evidence_tags": ["cap", "severity", "initial_therapy"],
+          "success_signal": "The learner distinguishes ward CAP from ICU-level illness."
+        },
+        {
+          "id": "cap-risk-check",
+          "label": "Checks resistant-organism risk before broadening",
+          "rubric_dimension_id": "evidence_uncertainty",
+          "importance": "core",
+          "keywords": ["recent antibiotics", "resistant", "microbiology", "healthcare exposure", "risk"],
+          "evidence_tags": ["cap", "stewardship", "value"],
+          "success_signal": "The learner names actual resistant-organism risk factors."
+        },
+        {
+          "id": "cap-value-check",
+          "label": "Frames unnecessary breadth as low-value care",
+          "rubric_dimension_id": "stewardship_value",
+          "importance": "core",
+          "keywords": ["narrow", "stewardship", "low-value", "formulary", "value"],
+          "evidence_tags": ["stewardship", "value"],
+          "success_signal": "The learner prefers the narrowest effective option."
+        }
+      ],
+      "hint_ladder": [
+        {
+          "level": "hint",
+          "prompt_template": "Hint: structure the answer around severity, resistant-organism risk, and whether a narrower formulary option still achieves the clinical goal."
+        },
+        {
+          "level": "evidence_summary",
+          "prompt_template": "Evidence summary: the local CAP summaries favour the narrowest empiric option justified by severity and resistance risk, followed by early review."
+        }
+      ]
+    },
+    {
+      "id": "node-48h-review",
+      "title": "48-hour review and de-escalation",
+      "context": "Forty-eight hours later the oxygen requirement is lower, the fever curve is settling, and cultures have not shown a resistant organism.",
+      "decision_prompt": "What would count as enough evidence to de-escalate rather than continue broad cover by default?",
+      "reflection_prompt": "What made de-escalation harder than escalation in your own reasoning?",
+      "node_tags": ["48h_review", "de_escalation", "stewardship"],
+      "allowed_source_tags": ["review", "cultures", "de-escalation", "stewardship", "value"],
+      "reference_ids": ["avbc-sustainability", "avbc-appropriateness"],
+      "socratic_prompts": [
+        "Which parts of the first 48 hours should actively push you toward narrowing therapy rather than preserving breadth unchanged?",
+        "How would you explain that de-escalation is part of safe initial prescribing rather than a retreat from safety?"
+      ],
+      "checkpoints": [
+        {
+          "id": "review-response-check",
+          "label": "Uses microbiology and clinical response to reassess",
+          "rubric_dimension_id": "reassessment_trajectory",
+          "importance": "core",
+          "keywords": ["culture", "oxygen", "afebrile", "review", "response", "stable"],
+          "evidence_tags": ["review", "cultures", "de-escalation"],
+          "success_signal": "The learner uses objective improvement and microbiology."
+        },
+        {
+          "id": "review-narrow-check",
+          "label": "Treats de-escalation as expected stewardship",
+          "rubric_dimension_id": "stewardship_value",
+          "importance": "core",
+          "keywords": ["de-escalate", "narrow", "stop", "broad", "stewardship"],
+          "evidence_tags": ["de-escalation", "stewardship", "value"],
+          "success_signal": "The learner states what to narrow or stop and why."
+        }
+      ],
+      "hint_ladder": [
+        {
+          "level": "hint",
+          "prompt_template": "Hint: improvement only matters if you connect it to what risk is no longer plausible enough to justify continued breadth."
+        },
+        {
+          "level": "evidence_summary",
+          "prompt_template": "Evidence summary: 48 to 72 hour review uses cultures, oxygen need, fever trajectory, and haemodynamic stability to justify narrowing."
+        }
+      ]
+    },
+    {
+      "id": "node-iv-oral",
+      "title": "IV-to-oral switch and duration",
+      "context": "The patient is mobilising, taking oral intake, and no longer needs intravenous access for another reason.",
+      "decision_prompt": "Would you continue IV therapy or switch to oral therapy, and how would you justify duration?",
+      "reflection_prompt": "Where did you notice the pull of inertia in your route or duration decision?",
+      "node_tags": ["iv_to_oral", "duration", "value"],
+      "allowed_source_tags": ["iv_to_oral", "duration", "discharge", "stewardship", "value"],
+      "reference_ids": ["avbc-evidence", "avbc-right-care"],
+      "socratic_prompts": [
+        "What problem is the IV line still solving right now, and is that problem clinical or merely habitual?",
+        "If every extra day had to do useful work, how would you defend the duration you are proposing?"
+      ],
+      "checkpoints": [
+        {
+          "id": "ivo-stability-check",
+          "label": "Checks clinical stability before switch",
+          "rubric_dimension_id": "reassessment_trajectory",
+          "importance": "core",
+          "keywords": ["stable", "oral", "eating", "improving", "haemodynamic"],
+          "evidence_tags": ["iv_to_oral", "duration", "value"],
+          "success_signal": "The learner names stability criteria for oral switch."
+        },
+        {
+          "id": "ivo-duration-check",
+          "label": "Justifies the shortest effective duration",
+          "rubric_dimension_id": "clinical_proportionality",
+          "importance": "core",
+          "keywords": ["duration", "shortest", "course", "response", "complication"],
+          "evidence_tags": ["duration", "stewardship", "value"],
+          "success_signal": "The learner ties duration to syndrome and response."
+        }
+      ],
+      "hint_ladder": [
+        {
+          "level": "hint",
+          "prompt_template": "Hint: ask whether extra IV time or extra days change outcome or only preserve comfort with the familiar."
+        },
+        {
+          "level": "evidence_summary",
+          "prompt_template": "Evidence summary: stable CAP patients who can absorb oral therapy generally do not benefit from habitual IV continuation, and duration should be justified rather than inherited."
+        }
+      ]
+    },
+    {
+      "id": "node-discharge",
+      "title": "Discharge, burden, and safety-netting",
+      "context": "The remaining reason for admission may be caution rather than ongoing instability. The patient wants to return home if the oral plan is clear.",
+      "decision_prompt": "How would you make the discharge decision so it remains safe, patient-centred, and value-conscious?",
+      "reflection_prompt": "What would have to change before you would call another inpatient day truly necessary?",
+      "node_tags": ["discharge", "patient_burden", "follow_up", "value"],
+      "allowed_source_tags": ["discharge", "follow_up", "patient_burden", "value", "stewardship"],
+      "reference_ids": ["avbc-patient-centred", "avbc-right-care"],
+      "socratic_prompts": [
+        "What residual risk truly requires admission, and what could instead be handled through safety-netting and follow-up?",
+        "How would you explain the discharge plan so the patient understands why discharge is reasonable and when to seek help?"
+      ],
+      "checkpoints": [
+        {
+          "id": "discharge-risk-check",
+          "label": "Separates instability from organisational caution",
+          "rubric_dimension_id": "clinical_proportionality",
+          "importance": "core",
+          "keywords": ["instability", "observe", "risk", "caution", "clinical"],
+          "evidence_tags": ["discharge", "patient_burden", "value"],
+          "success_signal": "The learner names whether the barrier is truly clinical."
+        },
+        {
+          "id": "discharge-followup-check",
+          "label": "Builds follow-up and red flags into discharge",
+          "rubric_dimension_id": "patient_burden_discharge",
+          "importance": "core",
+          "keywords": ["follow-up", "red flag", "return", "safety net", "review"],
+          "evidence_tags": ["follow_up", "discharge", "patient_burden"],
+          "success_signal": "The learner plans concrete counselling and review."
+        }
+      ],
+      "hint_ladder": [
+        {
+          "level": "hint",
+          "prompt_template": "Hint: separate what truly needs inpatient monitoring from what can be managed through counselling, review, and return precautions."
+        },
+        {
+          "level": "evidence_summary",
+          "prompt_template": "Evidence summary: supported discharge is reasonable when caution rather than instability is keeping the patient in hospital."
+        }
+      ]
+    }
+  ]
+}

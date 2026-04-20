@@ -1,0 +1,20 @@
+{
+  "id": "doc-discharge-followup",
+  "approved_by": "Clinical VCARE-SG team",
+  "approved_on": "2026-04-20",
+  "summary": "Discharge should turn on instability versus caution, with explicit counselling, return precautions, and feasible review.",
+  "chunks": [
+    {
+      "heading": "Discharge versus caution",
+      "content": "Discharge planning should ask whether the remaining barrier is clinical instability or organisational caution. If the barrier is organisational, convert it into concrete follow-up and safety-netting instead of defaulting to another inpatient day.",
+      "source_tags": ["discharge", "follow_up", "value"],
+      "node_tags": ["discharge", "follow_up", "patient_burden", "value"]
+    },
+    {
+      "heading": "Patient-centred safety-netting",
+      "content": "Patient-centred discharge counselling includes adherence, red-flag symptoms, when to return, and whether the patient can realistically follow the plan at home.",
+      "source_tags": ["discharge", "follow_up", "patient_burden"],
+      "node_tags": ["discharge", "follow_up", "patient_burden"]
+    }
+  ]
+}

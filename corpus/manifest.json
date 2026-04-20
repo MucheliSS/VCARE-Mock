@@ -1,0 +1,47 @@
+{
+  "corpus_version": "sg-cap-curated-v1",
+  "discipline": "Infectious Diseases",
+  "generated_at": "2026-04-20T00:00:00Z",
+  "entries": [
+    {
+      "id": "doc-avbc-primer",
+      "document_path": "documents/doc-avbc-primer.json",
+      "title": "Singapore AVBC primer",
+      "citation": "Curated summary of Singapore Appropriate and Value-Based Care principles for VCARE-SG.",
+      "provenance_url": "https://hpp.moh.gov.sg/avbc/about/",
+      "source_type": "curated_summary",
+      "source_tags": ["avbc", "value", "patient_burden"],
+      "node_tags": ["initial_therapy", "discharge", "value", "patient_burden"]
+    },
+    {
+      "id": "doc-cap-ward-guidance",
+      "document_path": "documents/doc-cap-ward-guidance.json",
+      "title": "Singapore-grounded CAP ward guidance",
+      "citation": "Curated summary of ward CAP initial therapy and 48-hour review principles for VCARE-SG.",
+      "provenance_url": "https://www.moh.gov.sg/",
+      "source_type": "curated_summary",
+      "source_tags": ["cap", "severity", "review", "cultures", "stewardship"],
+      "node_tags": ["initial_therapy", "48h_review", "de_escalation", "value"]
+    },
+    {
+      "id": "doc-iv-oral-duration",
+      "document_path": "documents/doc-iv-oral-duration.json",
+      "title": "IV-to-oral and duration principles",
+      "citation": "Curated summary of IV-to-oral switch and short-course stewardship principles for VCARE-SG.",
+      "provenance_url": "https://www.idsociety.org/",
+      "source_type": "curated_summary",
+      "source_tags": ["iv_to_oral", "duration", "stewardship", "value"],
+      "node_tags": ["iv_to_oral", "duration", "discharge", "value"]
+    },
+    {
+      "id": "doc-discharge-followup",
+      "document_path": "documents/doc-discharge-followup.json",
+      "title": "Discharge and safety-netting note",
+      "citation": "Curated summary of discharge, follow-up, and patient burden principles for VCARE-SG.",
+      "provenance_url": "https://www.moh.gov.sg/",
+      "source_type": "curated_summary",
+      "source_tags": ["discharge", "follow_up", "patient_burden", "value"],
+      "node_tags": ["discharge", "follow_up", "patient_burden", "value"]
+    }
+  ]
+}

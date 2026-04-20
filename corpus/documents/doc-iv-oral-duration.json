@@ -1,0 +1,20 @@
+{
+  "id": "doc-iv-oral-duration",
+  "approved_by": "Clinical VCARE-SG team",
+  "approved_on": "2026-04-20",
+  "summary": "Stable patients who can absorb oral therapy should not stay on intravenous treatment or prolonged courses out of habit alone.",
+  "chunks": [
+    {
+      "heading": "Route switch",
+      "content": "When the patient is clinically improving, haemodynamically stable, and able to take oral therapy, IV continuation should be questioned rather than preserved out of habit.",
+      "source_tags": ["iv_to_oral", "value", "stewardship"],
+      "node_tags": ["iv_to_oral", "duration", "value"]
+    },
+    {
+      "heading": "Duration discipline",
+      "content": "Antibiotic duration should be justified by syndrome, response, and complications. Extending treatment because discharge feels administratively easier is low-value care.",
+      "source_tags": ["duration", "stewardship", "value", "discharge"],
+      "node_tags": ["iv_to_oral", "duration", "discharge", "value"]
+    }
+  ]
+}

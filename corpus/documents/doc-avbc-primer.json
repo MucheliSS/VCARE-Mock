@@ -1,0 +1,20 @@
+{
+  "id": "doc-avbc-primer",
+  "approved_by": "Clinical VCARE-SG team",
+  "approved_on": "2026-04-20",
+  "summary": "Appropriate and Value-Based Care asks whether safety, effectiveness, burden, and resource use stay aligned with the actual clinical goal.",
+  "chunks": [
+    {
+      "heading": "Value-based care overview",
+      "content": "Escalation without plausible outcome benefit is low-value care. The clinician should ask whether the same goal can be achieved with narrower therapy, fewer interventions, or earlier discharge.",
+      "source_tags": ["avbc", "value"],
+      "node_tags": ["initial_therapy", "discharge", "value"]
+    },
+    {
+      "heading": "Patient burden lens",
+      "content": "Value-based decisions should be explained in patient terms: what benefit is expected now, what burden or harm may be added if unnecessary, and what makes a lower-burden plan still safe.",
+      "source_tags": ["avbc", "patient_burden", "value"],
+      "node_tags": ["discharge", "patient_burden", "value"]
+    }
+  ]
+}
